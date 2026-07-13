@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>alwaysvibewithme — Sneha Patwal's Creative Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz@9..144&family=Lora:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lora', serif;
+            background: #faf8f3;
+            color: #2d2d2d;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem 5%;
+            background: #fff;
+            border-bottom: 2px dashed #d4a574;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .nav-brand {
+            font-family: 'Fraunces', serif;
+            font-size: 1.8rem;
+            color: #c41e3a;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #2d2d2d;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        nav a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #c41e3a;
+            transition: width 0.3s;
+        }
+
+        nav a:hover:after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 5rem 5%;
+            background: linear-gradient(135deg, #faf8f3 0%, #fff5f0 100%);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .hero-text h1 {
+            font-family: 'Fraunces', serif;
+            font-size: 3.5rem;
+            color: #c41e3a;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 2rem;
+            max-width: 90%;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .btn-primary, .btn-secondary {
+            padding: 0.9rem 2rem;
+            border: none;
+            font-size: 0.95rem;
+            cursor: pointer;
+            text-decoration: none;
+            border-radius: 0;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        .btn-primary {
+            background: #c41e3a;
+            color: #fff;
+            border: 2px solid #c41e3a;
+        }
+
+        .btn-primary:hover {
+            background: #a01830;
+            border-color: #a01830;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #c41e3a;
+            border: 2px dashed #c41e3a;
+        }
+
+        .btn-secondary:hover {
+            background: #ffe8ec;
+        }
+
+        .hero-image {
+            text-align: center;
+            font-size: 4rem;
+        }
+
+        .polaroid-stack {
+            position: relative;
+            height: 300px;
+        }
+
+        .polaroid {
+            position: absolute;
+            width: 200px;
+            height: 220px;
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 0.8rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            font-family: 'Fraunces', serif;
+        }
+
+        .polaroid:nth-child(1) {
+            transform: rotate(-8deg) translateY(0);
+            z-index: 3;
+        }
+
+        .polaroid:nth-child(2) {
+            transform: rotate(5deg) translateY(20px);
+            z-index: 2;
+            margin-left: 30px;
+        }
+
+        .polaroid:nth-child(3) {
+            transform: rotate(-3deg) translateY(40px);
+            z-index: 1;
+            margin-left: 60px;
+        }
+
+        /* Biography Section */
+        .bio {
+            padding: 5rem 5%;
+            background: #fff;
+            border-top: 2px dashed #d4a574;
+            border-bottom: 2px dashed #d4a574;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .bio h2 {
+            font-family: 'Fraunces', serif;
+            font-size: 2rem;
+            color: #c41e3a;
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .bio h2:before {
+            content: '✨';
+            position: absolute;
+            left: -40px;
+            top: 0;
+        }
+
+        .bio h2:after {
+            content: '✨';
+            position: absolute;
+            right: -40px;
+            top: 0;
+        }
+
+        .bio p {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 1.5rem;
+        }
+
+        .bio-highlight {
+            font-style: italic;
+            color: #c41e3a;
+            font-weight: 600;
+        }
+
+        /* Pull Quote */
+        .pull-quote {
+            padding: 4rem 5%;
+            background: #fff5f0;
+            text-align: center;
+            border-left: 4px dashed #c41e3a;
+            border-right: 4px dashed #c41e3a;
+        }
+
+        .pull-quote p {
+            font-family: 'Fraunces', serif;
+            font-size: 1.8rem;
+            color: #c41e3a;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .pull-quote .attribution {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            color: #999;
+            margin-top: 1rem;
+            font-style: normal;
+        }
+
+        /* Latest Projects Section */
+        .projects {
+            padding: 5rem 5%;
+            background: #faf8f3;
+        }
+
+        .projects h2 {
+            font-family: 'Fraunces', serif;
+            font-size: 2.5rem;
+            color: #c41e3a;
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .projects h2:after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 2px;
+            background: #d4a574;
+            margin: 1rem auto 0;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .project-category {
+            background: #fff;
+            padding: 2.5rem;
+            border: 2px dashed #d4a574;
+            border-radius: 2px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(196, 30, 58, 0.1);
+        }
+
+        .project-category h3 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.5rem;
+            color: #c41e3a;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .project-category ul {
+            list-style: none;
+        }
+
+        .project-category li {
+            padding: 0.8rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        .project-category li:before {
+            content: '›';
+            position: absolute;
+            left: 0;
+            color: #d4a574;
+            font-weight: bold;
+        }
+
+        /* Skills Section */
+        .skills {
+            padding: 5rem 5%;
+            background: #fff;
+            border-top: 2px dashed #d4a574;
+        }
+
+        .skills h2 {
+            font-family: 'Fraunces', serif;
+            font-size: 2.5rem;
+            color: #c41e3a;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .skill-card {
+            background: #faf8f3;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid #e0d9d0;
+            transition: background 0.3s;
+        }
+
+        .skill-card:hover {
+            background: #fff5f0;
+        }
+
+        .skill-card h4 {
+            font-family: 'Fraunces', serif;
+            color: #c41e3a;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .skill-card p {
+            font-size: 0.9rem;
+            color: #777;
+            line-height: 1.6;
+        }
+
+        /* How I Work Section */
+        .how-i-work {
+            padding: 4rem 5%;
+            background: linear-gradient(90deg, #c41e3a 0%, #e05c73 100%);
+            color: #fff;
+        }
+
+        .how-i-work h2 {
+            font-family: 'Fraunces', serif;
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .values-strip {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .value {
+            text-align: center;
+        }
+
+        .value h4 {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .value p {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 5rem 5%;
+            background: #fff;
+            text-align: center;
+            border-top: 2px dashed #d4a574;
+        }
+
+        .contact h2 {
+            font-family: 'Fraunces', serif;
+            font-size: 2.5rem;
+            color: #c41e3a;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact p {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            font-family: 'Inter', sans-serif;
+            margin-bottom: 2rem;
+        }
+
+        .contact-link {
+            text-decoration: none;
+            color: #c41e3a;
+            font-weight: 600;
+            border: 2px solid #c41e3a;
+            padding: 0.7rem 1.5rem;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .contact-link:hover {
+            background: #c41e3a;
+            color: #fff;
+        }
+
+        .collab-note {
+            background: #ffe8ec;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            border-left: 4px solid #c41e3a;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: left;
+        }
+
+        .collab-note strong {
+            color: #c41e3a;
+        }
+
+        /* Footer */
+        footer {
+            padding: 3rem 5%;
+            background: #2d2d2d;
+            color: #fff;
+            text-align: center;
+            font-family: 'Inter', sans-serif;
+            border-top: 2px dashed #d4a574;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-credit {
+            color: #999;
+            font-size: 0.85rem;
+            margin-top: 1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+                font-size: 0.85rem;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                padding: 3rem 5%;
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .values-strip {
+                grid-template-columns: 1fr;
+            }
+
+            .polaroid {
+                width: 150px;
+                height: 170px;
+                font-size: 2rem;
+            }
+        }
+
+        /* Scroll animations */
+        .fade-in {
+            opacity: 0;
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-brand">alwaysvibewithme</div>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Welcome to my little corner of creativity and inspiration</h1>
+            <p>I'm <span class="bio-highlight">Sneha Patwal</span>, a creative marketer, writer, and visual artist building something beautiful every day. This is where I share my journey, ideas, and work that spark joy.</p>
+            <div class="cta-buttons">
+                <button class="btn-primary" onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">Explore My Work</button>
+                <a href="#contact" class="btn-secondary" style="display: flex; align-items: center; justify-content: center;">Let's Collaborate</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="polaroid-stack">
+                <div class="polaroid">✨</div>
+                <div class="polaroid">📸</div>
+                <div class="polaroid">🎨</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Biography Section -->
+    <section class="bio" id="about">
+        <h2>About Me</h2>
+        <p>Welcome to <span class="bio-highlight">Hopebysneha</span> — my creative workspace where I blend marketing strategy, personal essays, visual storytelling, and a love for all things beautiful.</p>
+        <p>As a <span class="bio-highlight">creative marketer</span> and <span class="bio-highlight">content creator</span>, I help brands and individuals tell their stories in ways that resonate. Whether it's crafting compelling narratives, designing visual experiences, or building authentic connections — I'm here to bring ideas to life.</p>
+        <p>Beyond the work, I'm passionate about <span class="bio-highlight">personal growth, artistic expression, and creating spaces where creativity thrives</span>.</p>
+    </section>
+
+    <!-- Pull Quote -->
+    <section class="pull-quote">
+        <p>"Creativity takes courage. Art is not what you see, but what you make others see."</p>
+        <div class="attribution">— Inspired by the creative journey</div>
+    </section>
+
+    <!-- Latest Projects Section -->
+    <section class="projects" id="projects">
+        <h2>Latest Projects</h2>
+        <div class="projects-grid">
+            <div class="project-category">
+                <h3>✍️ Writing</h3>
+                <ul>
+                    <li>Personal essay series exploring creativity and growth</li>
+                    <li>Short fiction collection diving into human emotion</li>
+                    <li>Poetry exploration of everyday moments and inspiration</li>
+                    <li>Content calendars and marketing narratives for brands</li>
+                </ul>
+            </div>
+            <div class="project-category">
+                <h3>🎨 Visual Arts</h3>
+                <ul>
+                    <li>Digital illustrations and character design</li>
+                    <li>Photography series capturing authentic moments</li>
+                    <li>Mixed media experiments blending textures and storytelling</li>
+                    <li>Graphic design for campaigns and social content</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <h2>What I Bring to the Table</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h4>📝 Content & Marketing</h4>
+                <p>Strategy, copywriting, SEO, social media content, email campaigns, and brand storytelling</p>
+            </div>
+            <div class="skill-card">
+                <h4>🎨 Design & Visual</h4>
+                <p>Graphic design, illustration, photography, UI/UX basics, Canva mastery, and visual narratives</p>
+            </div>
+            <div class="skill-card">
+                <h4>✨ Creative Direction</h4>
+                <p>Concept development, mood boarding, brand identity, art direction, and creative problem-solving</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How I Work Section -->
+    <section class="how-i-work">
+        <h2>How I Work</h2>
+        <div class="values-strip">
+            <div class="value">
+                <h4>Authentic</h4>
+                <p>Real stories, real passion, no fluff or trends that don't align with truth.</p>
+            </div>
+            <div class="value">
+                <h4>Collaborative</h4>
+                <p>Your vision + my expertise = something greater than either alone.</p>
+            </div>
+            <div class="value">
+                <h4>Intentional</h4>
+                <p>Every design choice, word, and creative decision serves a purpose.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Let's Connect</h2>
+        <p>I love connecting with fellow creatives, brands, and people who appreciate art in all its forms. Whether you have a collaboration idea, project opportunity, or just want to chat about creativity — I'm all ears!</p>
+        
+        <div class="contact-links">
+            <a href="https://www.instagram.com/alwaysvibewithme/" target="_blank" class="contact-link">Instagram</a>
+            <a href="https://pin.it/1EjgzH1Fp" target="_blank" class="contact-link">Pinterest</a>
+            <a href="mailto:hopebysneha@gmail.com" class="contact-link">Email</a>
+        </div>
+
+        <div class="collab-note">
+            <strong>✨ Open for Collaborations:</strong> UGC projects, brand partnerships, content creation, writing commissions, design work, or any creative ventures that align with authentic storytelling. Let's build something beautiful together.
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>alwaysvibewithme — Sneha Patwal's Creative & Marketing Workspace</p>
+        <p>Crafted with intention. Built for connection.</p>
+        <div class="footer-credit">
+            © 2026 Sneha Patwal. All creative work is original unless otherwise credited.
+        </div>
+    </footer>
+
+    <script>
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe project cards and skill cards on scroll
+        document.querySelectorAll('.project-category, .skill-card').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth card hover straighten effect
+        document.querySelectorAll('.project-category').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px) rotate(0deg)';
+            });
+        });
+    </script>
+</body>
+</html>
