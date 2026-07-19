@@ -1,43 +1,39 @@
-# alwaysvibewithme — Sneha Patwal's Creative Portfolio
+# Threadlight — A Reddit Storytelling Podcast Brand
 
-Welcome to my creative workspace! This is a beautifully crafted portfolio showcasing my journey as a **creative marketer, writer, and visual artist**.
+Threadlight is a polished landing page for a Reddit-inspired podcast brand. The concept turns viral threads, community debates, strange confessions, and emotional updates into a weekly audio show with an editorial, humane point of view.
 
 ## 🎯 What's Inside
 
-- **About Me** — My story and what I bring to creative projects
-- **Latest Projects** — Writing (essays, fiction, poetry) & Visual Arts (illustrations, photography, design)
-- **Skills & Expertise** — Content marketing, design, creative direction
-- **How I Work** — Authentic, collaborative, intentional approach
-- **Let's Connect** — Collaboration opportunities and contact links
+- **Brand Concept** — Positioning for a podcast born from online community stories
+- **Signature Segments** — Repeatable show formats built for Reddit-style storytelling
+- **Identity System** — Voice, visual direction, and tagline guidance
+- **Community Rules** — Guardrails for credit, humor, and listener participation
+- **Launch Direction** — A clear next step for a pilot arc and promotional kit
 
 ## 🌟 Key Features
 
-✨ **Luxurious Editorial Design** — Stitched-fabric aesthetic inspired by premium magazines like Kinfolk  
-🎨 **Responsive & Beautiful** — Works seamlessly on desktop, tablet, and mobile  
-📱 **Social Integration** — Direct links to Instagram, Pinterest, and email  
-🎯 **Call-to-Action Focused** — Built for collaborations and opportunities  
+✨ **Reddit-Inspired Design** — Warm cream editorial layout with Reddit-orange accents and thread-card styling  
+🎙️ **Podcast-Ready Messaging** — Hero copy, tagline, show promise, segment names, and launch angle  
+📱 **Responsive & Beautiful** — Works seamlessly on desktop, tablet, and mobile  
+🎯 **Call-to-Action Focused** — Built to guide the project toward a launch kit and pilot episodes  
 
 ## 📂 How to Use
 
-1. Open `index.html` in your browser to view the portfolio
-2. All content is customizable — update the sections as you create new projects
-3. The portfolio is live at: **https://snehapatwal10.github.io/Sneha-Patwal/**
+1. Open `index.html` in your browser to view the brand landing page
+2. Use the segment cards as a starting point for episode planning
+3. Adapt the launch note into trailer copy, subreddit outreach, or social captions
+4. The portfolio is live at: **https://snehapatwal10.github.io/Sneha-Patwal/**
 
-## 🔗 Find Me On
+## 💡 Brand Direction
 
-- **Instagram:** [@alwaysvibewithme](https://www.instagram.com/alwaysvibewithme/)
-- **Pinterest:** [pinterestyy](https://pin.it/1EjgzH1Fp)
-- **Email:** [hopebysneha@gmail.com](mailto:hopebysneha@gmail.com)
+Threadlight blends:
 
-## 💡 Design Inspiration
-
-This portfolio blends:
-- **Stitched/torn-paper motifs** (dashed borders, editorial touches)
-- **Warm color palette** (strawberry red #c41e3a, cream, gingham tones, gold)
-- **Premium typography** (Fraunces serif for display, Lora for body)
-- **Asymmetrical layouts** (rotated polaroid collages, pinned corkboard aesthetic)
-- **Intentional motion** (scroll animations, hover effects)
+- **Community-native storytelling** inspired by Reddit threads and comment culture
+- **Editorial warmth** so posts are treated like human stories, not disposable drama
+- **Repeatable podcast segments** that make episodes easy to structure
+- **Shareable visual language** using orange accents, rounded cards, and voting/comment motifs
+- **Responsible commentary** with clear rules around credit, consent, and punching up
 
 ---
 
-*Crafted with intention. Built for connection. Let's create something beautiful together.* ✨
+*Stories worth scrolling back for.* 🎧
